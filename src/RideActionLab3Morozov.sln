@@ -1,0 +1,35 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.28701.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RideActionCoreMorozov", "RideActionCoreMorozov\RideActionCoreMorozov.csproj", "{CFE9B075-BE34-4626-BE9F-E2B9E6E5635A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RideActionUnitTestsMorozov", "RideActionUnitTestsMorozov\RideActionUnitTestsMorozov.csproj", "{DC5DA362-1679-4A36-9252-2549D116DD37}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RideActionDataDrivenTestsMorozov", "RideActionDataDrivenTestsMorozov\RideActionDataDrivenTestsMorozov.csproj", "{8439EB98-1C35-43A0-89A8-02BCBE5EC70D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RideActionWinFormsMorozov", "RideActionWinFormsMorozov\RideActionWinFormsMorozov.csproj", "{A9A91F3F-E789-4DCC-A831-8FB0D5196840}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RideActionCodedUITestsMorozov", "RideActionCodedUITestsMorozov\RideActionCodedUITestsMorozov.csproj", "{1A61E523-CF5F-4F39-A0C3-C7AF00234BA1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RideActionDataDrivenCodedUITestsMorozov", "RideActionDataDrivenCodedUITestsMorozov\RideActionDataDrivenCodedUITestsMorozov.csproj", "{F177021D-233D-43FD-A22C-FDC5FBC66AA2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A61E523-CF5F-4F39-A0C3-C7AF00234BA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A61E523-CF5F-4F39-A0C3-C7AF00234BA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F177021D-233D-43FD-A22C-FDC5FBC66AA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F177021D-233D-43FD-A22C-FDC5FBC66AA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFE9B075-BE34-4626-BE9F-E2B9E6E5635A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFE9B075-BE34-4626-BE9F-E2B9E6E5635A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC5DA362-1679-4A36-9252-2549D116DD37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC5DA362-1679-4A36-9252-2549D116DD37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8439EB98-1C35-43A0-89A8-02BCBE5EC70D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8439EB98-1C35-43A0-89A8-02BCBE5EC70D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9A91F3F-E789-4DCC-A831-8FB0D5196840}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9A91F3F-E789-4DCC-A831-8FB0D5196840}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+EndGlobal
