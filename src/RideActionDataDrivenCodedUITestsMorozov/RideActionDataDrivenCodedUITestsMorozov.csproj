@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F177021D-233D-43FD-A22C-FDC5FBC66AA2}</ProjectGuid>
+    <ProjectTypeGuids>{3AC096D0-A1C2-E12C-1390-A8335801FDAB};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <RootNamespace>RideActionDataDrivenCodedUITestsMorozov</RootNamespace>
+    <AssemblyName>RideActionDataDrivenCodedUITestsMorozov</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <TestProjectType>UITest</TestProjectType>
+    <MorozovVsPublicAssemblies Condition="'$(MorozovVsPublicAssemblies)' == ''">$(DevEnvDir)PublicAssemblies</MorozovVsPublicAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+<Reference Include="System"/>
+<Reference Include="System.Core"/>
+<Reference Include="System.Data"/>
+<Reference Include="System.Windows.Forms"/><Reference Include="System.Drawing"/><Reference Include="WindowsBase"/>
+<Reference Include="Microsoft.VisualStudio.QualityTools.UnitTestFramework"><HintPath>$(MorozovVsPublicAssemblies)\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll</HintPath><Private>false</Private></Reference>
+<Reference Include="Microsoft.VisualStudio.QualityTools.CodedUITestFramework"><HintPath>$(MorozovVsPublicAssemblies)\Microsoft.VisualStudio.QualityTools.CodedUITestFramework.dll</HintPath><Private>false</Private></Reference>
+<Reference Include="Microsoft.VisualStudio.TestTools.UITesting"><HintPath>$(MorozovVsPublicAssemblies)\Microsoft.VisualStudio.TestTools.UITesting.dll</HintPath><Private>false</Private></Reference>
+<Reference Include="Microsoft.VisualStudio.TestTools.UITest.Common"><HintPath>$(MorozovVsPublicAssemblies)\Microsoft.VisualStudio.TestTools.UITest.Common.dll</HintPath><Private>false</Private></Reference>
+<Reference Include="Microsoft.VisualStudio.TestTools.UITest.Extension"><HintPath>$(MorozovVsPublicAssemblies)\Microsoft.VisualStudio.TestTools.UITest.Extension.dll</HintPath><Private>false</Private></Reference>
+<Reference Include="Microsoft.VisualStudio.TestTools.UITest.ExtensionUtilities"><HintPath>$(MorozovVsPublicAssemblies)\Microsoft.VisualStudio.TestTools.UITest.ExtensionUtilities.dll</HintPath><Private>false</Private></Reference>
+<Compile Include="RepairFormDataDrivenCodedUITestsMorozov.cs"/>
+<ProjectReference Include="..\RideActionCodedUITestsMorozov\RideActionCodedUITestsMorozov.csproj"><Project>{1A61E523-CF5F-4F39-A0C3-C7AF00234BA1}</Project><Name>RideActionCodedUITestsMorozov</Name></ProjectReference><Content Include="UICasesMorozov.csv"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
+
